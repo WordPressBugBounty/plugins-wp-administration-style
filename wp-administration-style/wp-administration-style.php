@@ -6,9 +6,9 @@ defined('ABSPATH') or die();
 /**
  * Plugin Name:                       استایل مدیریت وردپرس
  * Description:                       زیباسازی داشبورد مدیریت وردپرس به همراه فونت فارسی وزیرمتن برای خوانایی بهتر، سازگار با گوتنبرگ و ویرایشگر کلاسیک، حذف تبلیغات المنتور.
- * Version:                           7.5.1
- * Tested up to:                      7.1
- * Requires at least:                 5.0
+ * Version:                           8.0.0
+ * Tested up to:                      7.2
+ * Requires at least:                 7.2
  * Requires PHP:                      7.4
  * Author:                            بابک فرخوپاک
  * Author URI:                        https://babakfp.ir

@@ -1,9 +1,9 @@
 ﻿=== استایل مدیریت وردپرس ===
 
-Stable tag:                 7.5.1
-Version:                    7.5.1
-Tested up to:               7.1
-Requires at least:          5.0
+Stable tag:                 8.0.0
+Version:                    8.0.0
+Tested up to:               7.2
+Requires at least:          7.2
 Requires PHP:               7.4
 Contributors:               pixer
 Donate link:                https://babakfp.ir/donate
@@ -37,6 +37,10 @@ Tags:                       Farsi, فونت, فارسی, داشبورد, پیش�
 == Changelog ==
 
 ایشالا اگه وردپرس ظاهرکاربری جدید رو منتشر کنه٬ رو اون کار میکنیم.
+
+= 8.0.0 =
+
+- حل مشکل آیکون‌ها در منوها در نسخه ۷.۲ وردپرس.
 
 = 7.5.1 =
 
